@@ -1,0 +1,10 @@
+id = "context-mode.collective-memory"
+name = "Context Mode Collective Memory"
+version = "0.1.0"
+min_herdr_version = "0.7.4"
+description = "Indexes each new tab's project into Context Mode on Extreme SSD"
+platforms = ["macos"]
+
+[[events]]
+on = "tab.created"
+command = ["node", "index-tab.mjs"]
